@@ -2,7 +2,7 @@
 
 ### AI Engineer · LLM Integration · Agentic AI · Machine Learning
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=2563EB&vCenter=true&width=650&height=30&lines=Building+agents+that+don%27t+hallucinate+(much);Prompting+by+day%2C+debugging+by+night;Turning+prototypes+into+production" alt="Typing SVG" />
+Building local-first AI agents and delivering AI applications from architecture to deployment.
 
 [![GitHub followers](https://img.shields.io/github/followers/kailiang0120?label=Follow&style=flat-square)](https://github.com/kailiang0120)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/angkailiang)
