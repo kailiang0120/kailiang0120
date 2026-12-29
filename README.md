@@ -12,15 +12,9 @@ Building local-first AI agents and delivering AI applications from architecture 
 
 ## About
 
-I'm an AI Engineer specialising in LLM integration and agentic systems, with
-hands-on experience delivering production AI applications from architecture to
-cloud deployment. I care about making technical systems clear, reliable, and
-useful—not just impressive in a demo.
-
-Currently building **Monaw**, a local-first Windows AI agent with multi-provider
-LLM integration, MCP tools, browser and desktop automation, durable execution,
-and action-scoped approvals. I'm also building **Living Ink**, a zero-dependency
-design system for coding agents, and **Budgie**, a local-first AI finance app.
+I'm an AI engineer who likes making language models do real work.
+I build agents that can act, recover when things go wrong, and earn the trust of the people using them.
+I like clean architecture, messy problems, and software that works beyond the demo.
 
 📌 See my pinned projects below.
 
@@ -28,11 +22,22 @@ design system for coding agents, and **Budgie**, a local-first AI finance app.
 
 ## 🛠️ Tech Stack
 
+**AI Engineering**
+
 ![LLM Integration](https://img.shields.io/badge/LLM_Integration-343541?style=for-the-badge)
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-5454A7?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-425C75?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/MCP-20232A?style=for-the-badge)
 ![Tool Calling](https://img.shields.io/badge/Tool_Calling-536A68?style=for-the-badge)
+
+**Machine Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![OCR](https://img.shields.io/badge/OCR-536A68?style=for-the-badge)
+
+**Software Engineering**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-D5A700?style=for-the-badge&logo=javascript&logoColor=white)
@@ -41,9 +46,9 @@ design system for coding agents, and **Budgie**, a local-first AI finance app.
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OCR](https://img.shields.io/badge/OCR-536A68?style=for-the-badge)
+
+**Cloud & DevOps**
+
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
