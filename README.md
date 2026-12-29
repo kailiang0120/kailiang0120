@@ -1,16 +1,4 @@
-# Ang Kai Liang
-
-### AI Engineer · LLM Integration · Agentic AI · Machine Learning
-
-Building local-first AI agents and delivering AI applications from architecture to deployment.
-
-[![GitHub followers](https://img.shields.io/github/followers/kailiang0120?label=Follow&style=flat-square)](https://github.com/kailiang0120)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/angkailiang)
-[![Portfolio](https://img.shields.io/badge/Portfolio-kailiang.dev-333333?style=flat-square)](https://kailiang.dev)
-
-<br/>
-
-## About
+## Hey, I'm Kai.
 
 I'm an AI engineer who likes making language models do real work.
 I build agents that can act, recover when things go wrong, and earn the trust of the people using them.
@@ -19,6 +7,10 @@ I like clean architecture, messy problems, and software that works beyond the de
 📌 See my pinned projects below.
 
 📍 Based in Johor Bahru, Malaysia
+
+[![GitHub followers](https://img.shields.io/github/followers/kailiang0120?label=Follow&style=flat-square)](https://github.com/kailiang0120)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/angkailiang)
+[![Portfolio](https://img.shields.io/badge/Portfolio-kailiang.dev-333333?style=flat-square)](https://kailiang.dev)
 
 ## 🛠️ Tech Stack
 
