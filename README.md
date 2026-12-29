@@ -1,8 +1,8 @@
-## Hey, I'm Kai.
+## Hi, I'm Kai
 
-I'm an AI engineer who likes making language models do real work.
+I like making language models do real work.
 I build agents that can act, recover when things go wrong, and earn the trust of the people using them.
-I like clean architecture, messy problems, and software that works beyond the demo.
+I'm a fan of clean architecture, messy problems, and software that works beyond the demo.
 
 📌 See my pinned projects below.
 
