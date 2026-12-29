@@ -4,9 +4,7 @@ I like making language models do real work.
 I build agents that can act, recover when things go wrong, and earn the trust of the people using them.
 I'm a fan of clean architecture, messy problems, and software that works beyond the demo.
 
-📌 See my pinned projects below.
-
-📍 Based in Johor Bahru, Malaysia
+📍 Johor Bahru, Malaysia
 
 [![GitHub followers](https://img.shields.io/github/followers/kailiang0120?label=Follow&style=flat-square)](https://github.com/kailiang0120)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/angkailiang)
